@@ -4,5 +4,7 @@
 
 This repository is created to practise Git and GitHub workflows.
 
+\## About
 
+This project demonstrates basic Git and GitHub version control operations.
 
